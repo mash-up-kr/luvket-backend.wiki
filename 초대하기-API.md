@@ -1,4 +1,4 @@
-### 초대하기 토큰 발급
+### 상대방 초대 토큰 발급
 - **Endpoint: POST /api/invites/**
 
 - Header
