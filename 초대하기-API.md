@@ -44,7 +44,7 @@
 ```
 
 - Exception
-  - 등록되지 않은 인증코드 일 경우
+  - 초대 토큰이 만료되었을 경우
     - Http status code: 200
     - Response body
     ```json
@@ -53,7 +53,7 @@
       "errorMsg": "시간이 만료된 초대 토큰입니다."
     }
     ```
-  - 올바르지 않은 인증코드 일 경우
+  - 올바르지 않은 초대토큰 일 경우
     - Http status code: 400
     - Response body
     ```json
