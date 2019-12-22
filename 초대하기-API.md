@@ -42,3 +42,23 @@
     }
 }
 ```
+
+- Exception
+  - 등록되지 않은 인증코드 일 경우
+    - Http status code: 200
+    - Response body
+    ```json
+    {
+      "errorCode": 4401,
+      "errorMsg": "시간이 만료된 초대 토큰입니다."
+    }
+    ```
+  - 올바르지 않은 인증코드 일 경우
+    - Http status code: 400
+    - Response body
+    ```json
+    {
+      "errorCode": 4402,
+      "errorMsg": "올바르지 않은 초대 토큰 입니다."
+    }
+    ```
