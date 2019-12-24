@@ -1,12 +1,8 @@
-# 사용자 정보 저장 API
-
-
-
 ### 최초 로그인 후 사용자 정보 저장
 
 - **URL**
 
-  ec2**/api/users**
+  ec2주소/api/users
 
 - **Method:**
 
