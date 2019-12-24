@@ -2,7 +2,7 @@
 
 - **URL**
 
-  /api/users
+  **/api/users**
 
 - **Method:**
 
