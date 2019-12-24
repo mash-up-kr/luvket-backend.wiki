@@ -9,6 +9,8 @@
    `POST`
 
 - **Data Params**
+  
+  <*전부 Optional 이지만 추후 몇몇은 Required 로 변경될 가능성 있음*>
 
   **Optional:**
 
