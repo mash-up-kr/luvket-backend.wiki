@@ -1,15 +1,28 @@
+# 사용자 정보 저장 API
+
+
+
 ### 최초 로그인 후 사용자 정보 저장
 
-- **Endpoint: POST /api/users/**
+- **URL**
 
-- Body
+  ec2**/api/users**
 
-  | key               | value                         |
-  | ----------------- | ----------------------------- |
-  | uid               | 837DFH97DFJKE8                |
-  | email             | luvket@gmail.com              |
-  | name              | luv___ket                     |
-  | profile_image_url | 837DFHwef97DFJKE8!_@SdEOjdksq |
+- **Method:**
+
+   `POST`
+
+- **Data Params**
+
+  **Optional:**
+
+  `uid=[String]`
+
+  `email=[String]`
+
+  `name=[String]`
+
+  `profile_image_url=[String]`
 
   - example
 
@@ -22,9 +35,10 @@
   }
   ```
 
-- Response
+- **Success Response:**
 
   - status code: 200
+  - example 
 
   ```json
   {
@@ -38,8 +52,4 @@
   }
   ```
 
-
-
-
-
-
+  
