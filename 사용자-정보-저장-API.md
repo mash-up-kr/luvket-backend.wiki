@@ -26,4 +26,20 @@
 
   - status code: 200
 
-  // 응답부분을 LuvketResponse 를 이용해서 해보려고 했는데 응답의 data 부분에 어떤 걸 보내줘야하는지 고민이 되네요... UserSaveResponseDto 를 하나 만들어서 하는데 어떤걸 보내야되는걸까요...? 
+  ```json
+  {
+    "code": 200,
+    "message": "사용자 생성 성공",
+    "data":{
+    "id": 10,
+    "name": "luv___ket",
+    "profile_image_url": "837DFHwef97DFJKE8!_@SdEOjdksq"
+    }
+  }
+  ```
+
+
+
+
+
+
