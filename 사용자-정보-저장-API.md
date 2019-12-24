@@ -2,7 +2,7 @@
 
 - **URL**
 
-  ec2주소/api/users
+  /api/users
 
 - **Method:**
 
