@@ -1,5 +1,5 @@
 ### 상대방 초대 토큰 발급
-- **Endpoint: POST /api/invites/**
+- **Endpoint: POST /api/invites**
 
 - Header
 
@@ -53,5 +53,28 @@
     {
       "errorCode": 4402,
       "errorMsg": "올바르지 않은 초대 토큰 입니다."
+    }
+    ```
+
+### 초대 수락 API
+- **Endpoint: POST /api/invites/{token}/accept**
+
+- Response
+  - status code: 201
+```json
+{
+    "code": 201,
+    "message": "초대 수락 성공",
+}
+```
+
+- Exception
+  - 초대 수락 할 수 없는 상태
+    - Http status code: 400
+    - Response body
+    ```json
+    {
+      "errorCode": 4403,
+      "errorMsg": "올바르지 않는 초대입니다."
     }
     ```
