@@ -59,6 +59,13 @@
 ### 초대 수락 API
 - **Endpoint: POST /api/invites/{token}/accept**
 
+- Header
+
+| key | value |
+|:---:|:-----:|
+| uid | 837DFH97DFJKE8 |
+
+
 - Response
   - status code: 201
 ```json
