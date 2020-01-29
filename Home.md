@@ -5,3 +5,4 @@
 ### API DOCS
 - [초대하기 API](https://github.com/mash-up-kr/luvket-backend/wiki/초대하기-API)
 - [사용자 생성 API](https://github.com/mash-up-kr/luvket-backend/wiki/사용자-생성-API)
+- [럽킷 API](https://github.com/mash-up-kr/luvket-backend/wiki/%EB%9F%BD%ED%82%B7-API)
