@@ -13,6 +13,7 @@
 |:---:|:-----:|:-----------:|
 | page | 0 | 
 | title | | |
+| categoryIds | 1,2,3 |  |
 
 - Response
   - status code: 200
