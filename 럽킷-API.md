@@ -12,7 +12,7 @@
 | key | value | description |
 |:---:|:-----:|:-----------:|
 | page | 0 | 
-| title |  |  |
+| title | | |
 
 - Response
   - status code: 200
