@@ -13,7 +13,7 @@
 |:---:|:-----:|:-----------:|
 | page | 0 | 0부터 시작 |
 | title | 타이틀 | 해당 Param으로 시작되는 title을 조회 |
-| categoryIds | 1,2,3 |  |
+| categoryIds | 1,2,3 | 필요한 카테고리 Id |
 | complete | 0 | 완료여부 |
 | publicOpen | 0 | 나만보기 여부 |
 
