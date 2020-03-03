@@ -21,7 +21,7 @@
 ```
 
 ### 초대토큰으로 상대방 정보 조회 API
-- **Endpoint: POST /api/invites/{token}**
+- **Endpoint: GET /api/invites/{token}**
 
 - Response
   - status code: 200
